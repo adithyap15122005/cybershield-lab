@@ -1,0 +1,72 @@
+{
+    "currentRequests":  93,
+    "threshold":  30,
+    "windowSizeMs":  60000,
+    "utilizationPercent":  310,
+    "requestsPerSecond":  1.55,
+    "baselineRPS":  2,
+    "uniqueIPs":  16,
+    "entropy":  0.976,
+    "distribution":  [
+                         9,
+                         11,
+                         9,
+                         9,
+                         9,
+                         10,
+                         9,
+                         9,
+                         9,
+                         9
+                     ],
+    "topIPs":  [
+                   {
+                       "ip":  "10.0.0.5",
+                       "requests":  10,
+                       "ratePerSecond":  0.17,
+                       "sharePercent":  10.8,
+                       "isThreat":  false
+                   },
+                   {
+                       "ip":  "192.168.1.25",
+                       "requests":  10,
+                       "ratePerSecond":  0.17,
+                       "sharePercent":  10.8,
+                       "isThreat":  false
+                   },
+                   {
+                       "ip":  "10.0.0.50",
+                       "requests":  9,
+                       "ratePerSecond":  0.15,
+                       "sharePercent":  9.7,
+                       "isThreat":  false
+                   },
+                   {
+                       "ip":  "192.168.1.100",
+                       "requests":  8,
+                       "ratePerSecond":  0.13,
+                       "sharePercent":  8.6,
+                       "isThreat":  false
+                   },
+                   {
+                       "ip":  "10.0.0.12",
+                       "requests":  7,
+                       "ratePerSecond":  0.12,
+                       "sharePercent":  7.5,
+                       "isThreat":  false
+                   }
+               ],
+    "status":  "NORMAL",
+    "statusSince":  1770539317179,
+    "statusEnteredAt":  1770539317179,
+    "timeInStatus":  108,
+    "decisionReason":  "System operating within normal parameters.",
+    "autonomousMode":  false,
+    "demoAttackMode":  false,
+    "blockedCount":  0,
+    "rateLimitedCount":  0,
+    "autoActions":  [
+
+                    ],
+    "timestamp":  1770539426050
+}
